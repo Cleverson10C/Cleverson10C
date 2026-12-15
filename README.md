@@ -15,10 +15,10 @@ Meu foco é **automatizar tarefas repetitivas** e **transformar dados em decisõ
 
 ## 🛠️ O que faço
 
-- Desenvolvo APIs REST com autenticação, controle de acesso e testes automatizados.
-- Automatizo cadastros em sites, geração de contratos e processamento de arquivos XML e Excel.
-- Crio painéis interativos para explorar indicadores de produção, recrutamento e desempenho escolar.
-- Exploro o uso de IA para responder a perguntas com base em documentos próprios.
+⚙️ Desenvolvo APIs REST com autenticação, controle de acesso e testes automatizados.<br>
+🔄 Automatizo cadastros em sites, geração de contratos e processamento de arquivos XML e Excel.<br>
+📊 Crio painéis interativos para explorar indicadores de produção, recrutamento e desempenho escolar.<br>
+🤖 Exploro o uso de IA para responder a perguntas com base em documentos próprios.
 
 ## 🚀 Projetos em destaque
 
